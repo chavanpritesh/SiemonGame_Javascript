@@ -1,7 +1,7 @@
 
 
 
- Simon Game 🎮
+ **Simon Game 🎮**
 
 A classic Simon Memory Game built using HTML, CSS, and JavaScript.
 The game tests your memory by generating a sequence of colors that you must repeat correctly. With each level, the sequence becomes longer and more challenging.
@@ -66,7 +66,7 @@ SimonGame/
 
 Pritesh Chavan
 
- GitHub: [https://github.com/yourusername](https://github.com/chavanpritesh)
+ GitHub: [https://github.com/chavanpritesh](https://github.com/chavanpritesh)
 
 
 
